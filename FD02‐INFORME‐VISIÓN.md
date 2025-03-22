@@ -59,7 +59,7 @@
    4.4. [Costos y Precios](#costos-y-precios)
    4.5. [Licenciamiento e instalación](#licenciamiento-e-instalación)  
 5. [Características del Producto](#características-del-producto)  
-6. [Restricciones](#restricciones)  
+6. [Restricciones](#6.-restricciones)  
 
 ---
 

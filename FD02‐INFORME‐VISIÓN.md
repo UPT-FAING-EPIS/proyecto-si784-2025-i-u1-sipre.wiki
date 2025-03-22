@@ -59,11 +59,11 @@
    4.4. [Costos y Precios](#costos-y-precios)
    4.5. [Licenciamiento e instalación](#licenciamiento-e-instalación)  
 5. [Características del Producto](#características-del-producto)  
-6. [Restricciones](#6.-restricciones)  
+6. [Restricciones](#restricciones)  
 
 ---
 
-## 1. Introducción  
+## Introducción  
 
 ### Propósito  
 El propósito de este proyecto es desarrollar una herramienta que permita la conversión automática de presentaciones creadas en formato Markdown con Marp a archivos de vídeo. Actualmente, Marp facilita la creación de diapositivas mediante sintaxis Markdown, ofreciendo una solución eficiente para la generación de presentaciones en entornos de desarrollo. Sin embargo, no cuenta con una funcionalidad nativa para exportar dichas presentaciones en formato de video, lo que limita su aplicación en contextos donde se requiere contenido audiovisual sin intervención manual.
@@ -96,7 +96,7 @@ En la actualidad, la creación de videos educativos, promocionales y de divulgac
 
 ---
 
-## 2. Posicionamiento  
+## Posicionamiento  
 ### Oportunidad de Negocio  
 El sistema se posicionará como una herramienta innovadora para la automatización de la creación de videos a partir de presentaciones Markdown. Su principal diferenciador será la conservación fiel de animaciones y diseños de Marp, sin requerir edición manual posterior.
 
@@ -109,7 +109,7 @@ Este vacío en el mercado crea una barrera para creadores de contenido, docentes
 
 ---
 
-## 3. Descripción de interesados y usuarios  
+## Descripción de interesados y usuarios  
 ### Resumen de los interesados  
 Los interesados en el sistema incluyen diversas personas y entidades que pueden beneficiarse de la conversión automatizada de Markdown a video. Entre ellos se encuentran:
 - **Docentes y capacitadores:** Necesitan transformar materiales educativos en videos accesibles y atractivos para sus estudiantes.
@@ -163,7 +163,7 @@ Los usuarios del sistema son aquellas personas que utilizarán directamente la h
 
 ---
 
-## 4. Vista General del Producto  
+## Vista General del Producto  
 ### Perspectiva del Producto  
 Este producto se posiciona como una herramienta innovadora dentro del mercado de creación de contenido audiovisual, particularmente para personas y organizaciones que necesitan convertir documentos escritos en videos sin conocimientos avanzados de edición. Al automatizar el proceso de creación de videos, el convertidor permite a los usuarios crear presentaciones de alta calidad a partir de su contenido Markdown de forma sencilla y accesible. Además, se integra fácilmente con plataformas de distribución como YouTube, facilitando la difusión del contenido generado. La solución se diferencia de las herramientas tradicionales de edición de video por su enfoque simplificado, lo que hace que la creación de videos sea accesible a una audiencia más amplia
 
@@ -212,14 +212,14 @@ El software estará disponible bajo un modelo de suscripción basado en el uso d
 Como aplicación web, no se requiere instalación de software tradicional en el dispositivo del usuario. En su lugar, el acceso a la herramienta se realizará a través de un navegador web. A continuación, se detallan los pasos de acceso y los requisitos.
 
 
-## 5. Características del Producto
+## Características del Producto
 - **Conversión Automática de Markdown a Video:** El producto convierte archivos Markdown en videos automáticamente, manteniendo la estructura original del contenido, como encabezados, listas, enlaces y texto.
 - **Soporte de Formatos de Video:** El producto permite la exportación de los videos generados en formato MP4, compatible con la mayoría de las plataformas de distribución y reproducción.
 - **Subida y Gestión de Archivos Markdown:** Los usuarios pueden cargar archivos Markdown (.md) directamente a la plataforma desde su computadora o desde servicios en la nube como Google Drive o Dropbox.
 - **Interfaz de Usuario Intuitiva:** Una interfaz fácil de usar, diseñada para usuarios sin experiencia en edición de video, que permite arrastrar y soltar elementos, personalizar configuraciones y previsualizar el video antes de la exportación.
 
 
-## 6. Restricciones
+## Restricciones
 - **Limitaciones de Funcionalidades en la Versión Gratuita:** Los usuarios con la versión gratuita solo podrán realizar un número determinado de conversiones de archivos Markdown a video por mes (por ejemplo, 3 conversiones por mes).
 - **Dependencia de Conexión a Internet:** Al ser una aplicación basada en la web, el sistema requiere una conexión a Internet constante y estable para cargar archivos Markdown, procesar el video y realizar la exportación. No será posible usar la herramienta sin conexión.
 - **Capacidad de Almacenamiento Limitada en Planes Gratuitos:** Los usuarios de la versión gratuita tendrán un límite en la cantidad de videos almacenados en su cuenta en la nube (por ejemplo, hasta 5 videos almacenados simultáneamente).

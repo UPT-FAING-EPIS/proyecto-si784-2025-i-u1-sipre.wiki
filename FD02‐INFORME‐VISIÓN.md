@@ -4,8 +4,7 @@
 
 ### Escuela Profesional de Ingeniería de Sistemas
 
-# Proyecto  
-**Convertidor Automático de Markdown a Video Interactivo - Markdown2Video**
+# Proyecto: Convertidor Automático de Markdown a Video Interactivo - Markdown2Video
 
 **Curso:** Calidad y Pruebas de Software  
 **Docente:** Ing. Patrick Jose Cuadros Quiroga  
